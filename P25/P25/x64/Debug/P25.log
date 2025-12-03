@@ -1,2 +1,3 @@
-﻿  Source.cpp
-  P25.vcxproj -> C:\Users\User\source\repos\HW4\P25\x64\Debug\P25.exe
+﻿  P25.cpp
+C:\Users\tommy\Desktop\新增資料夾\P25\P25.cpp(20,15): warning C4244: '引數': 將 'time_t' 轉換為 'unsigned int'，由於類型不同，可能導致資料遺失
+  P25.vcxproj -> C:\Users\tommy\Desktop\新增資料夾\P25\x64\Debug\P25.exe
